@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "my-workflows",
+  "version": "0.1.0",
+  "description": "Load personal workflow guidance at the start of a Codex session."
+}
