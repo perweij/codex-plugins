@@ -10,3 +10,5 @@ codex plugin add my-workflows@codex-plugins
 Open `/hooks` in Codex, review and trust the `my-workflows` startup hook, then start a fresh session. The hook loads [your personal defaults](plugins/my-workflows/AGENTS.md) across projects.
 
 To add a skill, hook, or plugin, follow the [repository guide](AGENTS.md).
+
+In a Git repository with executables you want to distribute, ask Codex “Add Fleet packaging to this repository” or invoke `$my-workflows:fleet-prepare-git-repo`. The skill identifies the public commands, adds `fleet.scm`, and verifies that each command runs through a Fleet-style symlink.
