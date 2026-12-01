@@ -32,4 +32,10 @@ Ask Codex “Clean up my old worktrees” to inventory clones, choose owners and
 
 In a Git repository with executables you want to distribute, ask Codex “Add Fleet packaging to this repository” or invoke `$my-workflows:fleet-prepare-git-repo`. The skill identifies the public commands, adds `fleet.scm`, and verifies that each command runs through a Fleet-style symlink.
 
+Invoke `$my-workflows:athena-prod` to search Swedish public-sector publications and inspect metadata, passages, or source files in production Athena. The skill can query the public APIs directly. To use Athena MCP as well, register it once and start a fresh Codex session.
+
+```sh
+codex mcp add athena-prod --url https://athena.datalabbet.se/mcp
+```
+
 To add a skill, hook, or plugin, follow the [repository guide](AGENTS.md).
